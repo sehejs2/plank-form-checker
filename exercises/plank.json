@@ -1,0 +1,11 @@
+{
+  "exercise": "plank",
+  "description": "Angle thresholds for evaluating plank form, measured at the hip joint (shoulder-hip-knee).",
+  "hip_angle": {
+    "sagging_below": 160,
+    "good_form_min": 160,
+    "good_form_max": 180,
+    "too_high_above": 195
+  },
+  "min_landmark_visibility": 0.5
+}
